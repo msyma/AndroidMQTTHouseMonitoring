@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">MyHouse</string>
+    <string name="action_settings">Settings</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">Connect to Broker MQTT</string>
+    <string name="second_fragment_label">Select Camera</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+
+    <string name="my_name_text">MyHouse</string>
+    <string name="my_content_text">Panel monitoringu</string>
+    <string name="login_badge">SMART HOME • MQTT</string>
+    <string name="login_subtitle">Podgląd kamer i statystyk serwera</string>
+    <string name="login_card_title">Połączenie z brokerem</string>
+    <string name="login_card_desc">Wpisz dane dostępowe do serwera MQTT</string>
+    <string name="hint_broker_url">Adres brokera MQTT</string>
+    <string name="hint_username">Użytkownik</string>
+    <string name="hint_password">Hasło</string>
+    <string name="status_connected">Połączono</string>
+    <string name="status_connecting">Łączenie…</string>
+    <string name="status_disconnected">Rozłączono</string>
+    <string name="status_reconnecting">Ponawianie…</string>
+    <string name="section_activity_chart">Aktywność kamer</string>
+    <string name="section_server_storage">Pamięć serwera</string>
+    <string name="section_cameras">Kamery</string>
+    <string name="draw_chart">Odśwież</string>
+    <string name="refresh_session">Wyloguj</string>
+    <string name="chart_no_data_placeholder">Kliknij „Odśwież”, aby załadować wykres</string>
+    <string name="connect">Połącz</string>
+    <string name="connecting">Łączenie…</string>
+    <string name="fill_all_fields">Proszę wypełnić wszystkie pola</string>
+    <string name="connection_success">Udane połączenie</string>
+    <string name="connection_error">Błąd podczas łączenia: %1$s</string>
+    <string name="connection_lost_reconnecting">Połączenie utracone. Próba ponownego połączenia…</string>
+    <string name="connection_restored">Połączenie przywrócone!</string>
+    <string name="no_mqtt_connection">Brak połączenia z MQTT</string>
+    <string name="waiting_for_data">Oczekiwanie na dane z serwera…</string>
+    <string name="no_chart_data">Brak danych do wyświetlenia wykresu</string>
+    <string name="mqttPassword"></string>
+    <string name="mqttUser">User Name</string>
+    <string name="ipMqtt">tcp://192.0.2.1:1883</string>
+    <string name="front">Front Lewo</string>
+    <string name="front2">Front Prawo</string>
+    <string name="east" >East - Wschod</string>
+    <string name="west" >West - Zachod</string>
+    <string name="enter">North - Drzwi</string>
+    <string name="selected_camera">Selected Camera</string>
+    <string name="memory">Memory\n</string>
+    <string name="check_memory">Sprawdź</string>
+
+    <!-- ThirdFragment -->
+    <string name="loading_image">Pobieranie zdjęcia…</string>
+    <string name="error_loading_image">Błąd ładowania zdjęcia</string>
+    <string name="latest_photo_toast">To jest najnowsze zdjęcie!</string>
+    <string name="no_photos_for_camera">Brak zdjęć dla tej kamery</string>
+    <string name="image_download_timeout">Przekroczono czas pobierania zdjęcia</string>
+    <string name="btn_prev">Poprz.</string>
+    <string name="btn_next">Nast.</string>
+    <string name="btn_prev_10">-10</string>
+    <string name="btn_next_10">+10</string>
+    <string name="btn_jump_hint">Wybierz datę</string>
+    <string name="desc_back">Wstecz</string>
+    <string name="desc_refresh">Odśwież zdjęcie</string>
+    <string name="desc_reset_zoom">Resetuj powiększenie</string>
+    <string name="desc_hide_menu">Ukryj menu (pełny ekran)</string>
+    <string name="show_menu">Pokaż menu</string>
+</resources>

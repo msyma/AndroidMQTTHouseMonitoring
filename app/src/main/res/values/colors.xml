@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Dark Slate Palette -->
+    <color name="bg_primary">#FF0B1120</color>
+    <color name="bg_canvas">#FF060A13</color>
+    <color name="surface_card">#FF141D2E</color>
+    <color name="surface_card_translucent">#E6141D2E</color>
+    <color name="surface_card_elevated">#FF1C283D</color>
+    <color name="surface_stroke">#FF27364F</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFF8FAFC</color>
+    <color name="text_secondary">#FF94A3B8</color>
+    <color name="text_muted">#FF64748B</color>
+
+    <!-- Accents -->
+    <color name="accent_emerald">#FF10B981</color>
+    <color name="accent_emerald_dark">#FF059669</color>
+    <color name="accent_emerald_container">#FF113029</color>
+    <color name="accent_emerald_stroke">#FF1E5645</color>
+
+    <color name="accent_sky">#FF38BDF8</color>
+    <color name="accent_sky_dark">#FF0284C7</color>
+    <color name="accent_sky_container">#FF122A42</color>
+    <color name="accent_sky_stroke">#FF1E4970</color>
+
+    <color name="accent_danger">#FFF43F5E</color>
+    <color name="accent_danger_container">#FF331622</color>
+    <color name="accent_amber">#FFF59E0B</color>
+
+    <!-- Chart Fill Gradients -->
+    <color name="chart_front_line">#FF10B981</color>
+    <color name="chart_front_fill">#3810B981</color>
+    <color name="chart_other_line">#FF38BDF8</color>
+    <color name="chart_other_fill">#3838BDF8</color>
+    <color name="chart_grid">#FF233047</color>
+
+    <!-- Legacy / Compatibility -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#FF10B981</color>
+    <color name="blue">#FF38BDF8</color>
+    <color name="red">#FFF43F5E</color>
+    <color name="lime">#FF34D399</color>
+    <color name="redT">#FFE11D48</color>
+</resources>
